@@ -58,8 +58,8 @@ Según la sección 4 de la guía, a Cdigital se sube **solo el PDF del póster**
 1. Revisa los integrantes en el notebook, la app y este documento. Crea un repositorio público en GitHub para el proyecto. Sube el contenido del proyecto descomprimido. Deja `app.py`, `entrenar.py`, el notebook y `requirements.txt` en la raíz. Conserva `.streamlit/`, `resultados/` y `datos/`. Omite la carpeta local `.venv/`, archivos de credenciales y la carpeta privada de preparación `entrega/`.
 2. En [Streamlit Community Cloud](https://share.streamlit.io/), selecciona **Create app**, el repositorio, la rama correspondiente y `app.py`. En las opciones avanzadas elige Python 3.12 y despliega. Verifica que la URL sea pública. Consulta la [guía oficial de despliegue](https://docs.streamlit.io/deploy/streamlit-community-cloud/deploy-your-app/deploy).
 3. Graba una sustentación de 3 a 5 minutos con la demostración en vivo. Usa el guion de `entrega/` como apoyo y publica el video en YouTube con visibilidad pública.
-4. El póster se prepara fuera de la aplicación y está en `entrega/Poster_ACA1_Retencion.pdf`. Ya incluye los QR y enlaces del [repositorio](https://github.com/GabrielBetinV/aca_aprendizaje_automatico) y de la [aplicación](https://acaaprendizajeautomatico-gs6yhpbvrd8rp7eccgt5fc.streamlit.app/). Falta el del video de YouTube.
-5. Abre los tres enlaces del PDF en una ventana privada, escanea los QR y verifica que cualquiera pueda acceder sin solicitar permiso. Sube a Cdigital ese PDF cuando tenga el enlace del video.
+4. El póster se prepara fuera de la aplicación y está en `entrega/Poster_ACA1_Retencion.pdf`. Ya incluye los QR y enlaces del [repositorio](https://github.com/GabrielBetinV/aca_aprendizaje_automatico), de la [aplicación](https://acaaprendizajeautomatico-gs6yhpbvrd8rp7eccgt5fc.streamlit.app/) y del [video de sustentación](https://youtu.be/TRQl-gzLzik).
+5. Abre los tres enlaces del PDF en una ventana privada, escanea los QR y verifica que cualquiera pueda acceder sin solicitar permiso. Sube a Cdigital ese PDF.
 
 ## 5. Datos y límites
 
