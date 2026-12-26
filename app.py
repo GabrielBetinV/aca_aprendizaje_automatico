@@ -76,7 +76,7 @@ if 'recencia' not in st.session_state:
     preset('Compra única')
 
 html("""<div class="banner"><div><div class="eyebrow">CRM &nbsp; / &nbsp; ONLINE RETAIL II</div>
-<div class="heading">Retención a 90 días</div><div class="team">Gabril Antonio Betin Valdes · Jenny Carolina Pedraza López · Kevin David Acero Rodríguez · John Alexander Mendoza Sanabria · Santiago Loaiza Sánchez</div></div>
+<div class="heading">Retención a 90 días</div><div class="team">Gabril Antonio Betin Valdes · Jenny Carolina Pedraza López · Kevin David Acero Rodríguez · John Alexander Mendoza Sanabria · Santiago Loaiza Sanchez</div></div>
 <div class="headside">Historial de 180 días<br>Reino Unido · Compras en GBP</div></div>""")
 sim,camp,comp=st.tabs(['Simulador','Campaña','Modelos'])
 with sim:

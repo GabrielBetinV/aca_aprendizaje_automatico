@@ -1,6 +1,6 @@
 # ACA 1 · ¿Quién dejará de comprar en los próximos 90 días?
 
-**Integrantes:** Gabril Antonio Betin Valdes · Jenny Carolina Pedraza López · Kevin David Acero Rodríguez · John Alexander Mendoza Sanabria · Santiago Loaiza Sánchez  
+**Integrantes:** Gabril Antonio Betin Valdes · Jenny Carolina Pedraza López · Kevin David Acero Rodríguez · John Alexander Mendoza Sanabria · Santiago Loaiza Sanchez  
 **CUN · Especialización en Inteligencia Artificial**  
 Aprendizaje Automático. Tema 2, CRM y retención. Docente Hamilton Rivera Flor.
 
