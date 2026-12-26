@@ -169,7 +169,7 @@ with comp:
 with poster:
     seccion('Generar el póster con enlaces públicos','Ingresa los vínculos publicados y verifica su acceso en una ventana privada. No se publicará ningún archivo desde esta aplicación.')
     with st.form('datos_poster'):
-        autor=st.text_input('Integrantes',value='Gabril Antonio Betin Valdes · Jenny Carolina Pedraza López · Kevin David Acero Rodríguez · John Alexander Mendoza Sanabria',max_chars=155)
+        autor=st.text_input('Integrantes',value='Gabril Antonio Betin Valdes · Jenny Carolina Pedraza López · Kevin David Acero Rodríguez · John Alexander Mendoza Sanabria · Santiago Loaiza Sánchez',max_chars=155)
         url_repo=st.text_input('Repositorio público con el notebook y el código',placeholder='https://github.com/…')
         url_app=st.text_input('Aplicación pública',placeholder='https://…streamlit.app')
         url_video=st.text_input('Video público de YouTube',placeholder='https://youtu.be/…')

@@ -1,8 +1,0 @@
-.venv/
-__pycache__/
-*.pyc
-.ipynb_checkpoints/
-.streamlit/secrets.toml
-datos/online_retail_II.xlsx
-entrega/
-.DS_Store
