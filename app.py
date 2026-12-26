@@ -20,8 +20,8 @@ div[data-testid="stVerticalBlock"]{gap:.72rem}
 [data-testid="stButton"] button {border-color:#B9CFCE;background:#FFF;height:2.6rem}
 .banner {background:#0C3245;color:white;padding:22px 28px;border-radius:17px;display:flex;align-items:center;justify-content:space-between;gap:12px}
 .eyebrow {font-size:12px;font-weight:750;letter-spacing:2px;color:#80E4CA;}
-.heading {font-weight:720;letter-spacing:-1.2px;font-size:34px;line-height:1.28;margin-top:4px}
-.headside {color:#D8EBEE;font-size:15px;line-height:1.55;text-align:right}
+.heading {font-weight:720;letter-spacing:-1.2px;font-size:34px;line-height:1.28;margin-top:4px} .team {color:#D8EBEE;font-size:14px;line-height:1.5;margin-top:6px}
+.headside {white-space:nowrap;color:#D8EBEE;font-size:15px;line-height:1.55;text-align:right}
 .section {font-size:22px;font-weight:700;letter-spacing:-.55px;margin:7px 0 2px;}
 .muted {font-size:14px;color:#4E6571;line-height:1.48;margin:0 0 3px}
 .panel {background:#FFF;border:1px solid #DDE6E6;padding:14px 20px;border-radius:14px;margin-top:8px}
@@ -76,7 +76,7 @@ if 'recencia' not in st.session_state:
     preset('Compra única')
 
 html("""<div class="banner"><div><div class="eyebrow">CRM &nbsp; / &nbsp; ONLINE RETAIL II</div>
-<div class="heading">Retención a 90 días</div></div>
+<div class="heading">Retención a 90 días</div><div class="team">Gabriel Antonio Betin Valdes · Jenny Carolina Pedraza López · Kevin David Acero Rodríguez · John Alexander Mendoza Sanabria · Santiago Loaiza Sánchez</div></div>
 <div class="headside">Historial de 180 días<br>Reino Unido · Compras en GBP</div></div>""")
 sim,camp,comp=st.tabs(['Simulador','Campaña','Modelos'])
 with sim:
