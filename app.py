@@ -78,7 +78,7 @@ if 'recencia' not in st.session_state:
 html("""<div class="banner"><div><div class="eyebrow">CRM &nbsp; / &nbsp; ONLINE RETAIL II</div>
 <div class="heading">Retención a 90 días</div></div>
 <div class="headside">Historial de 180 días<br>Reino Unido · Compras en GBP</div></div>""")
-sim,camp,comp,poster=st.tabs(['Simulador','Campaña','Modelos','Póster'])
+sim,camp,comp=st.tabs(['Simulador','Campaña','Modelos'])
 with sim:
     izq,der=st.columns([1.08,1],gap='large')
     with izq:
@@ -166,20 +166,5 @@ with comp:
         seccion('Qué miden las cifras')
         st.write('AUC evalúa el orden del riesgo. AP resume la precisión a distintos niveles de sensibilidad. F1 combina precisión y sensibilidad. Un Brier menor indica menor error de probabilidad.')
         st.download_button('Descargar métricas CSV',(RES/'metricas.csv').read_bytes(),'metricas.csv','text/csv')
-with poster:
-    seccion('Generar el póster con enlaces públicos','Ingresa los vínculos publicados y verifica su acceso en una ventana privada. No se publicará ningún archivo desde esta aplicación.')
-    with st.form('datos_poster'):
-        autor=st.text_input('Integrantes',value='Gabril Antonio Betin Valdes · Jenny Carolina Pedraza López · Kevin David Acero Rodríguez · John Alexander Mendoza Sanabria · Santiago Loaiza Sánchez',max_chars=155)
-        url_repo=st.text_input('Repositorio público con el notebook y el código',placeholder='https://github.com/…')
-        url_app=st.text_input('Aplicación pública',placeholder='https://…streamlit.app')
-        url_video=st.text_input('Video público de YouTube',placeholder='https://youtu.be/…')
-        generar=st.form_submit_button('Preparar PDF',type='primary')
-    if generar:
-        from personalizar import crear_pdf
-        try:
-            pdf=crear_pdf(autor,[url_repo,url_app,url_video])
-            st.download_button('Descargar póster con enlaces y códigos QR',pdf,'Poster_ACA1_Final.pdf','application/pdf')
-        except ValueError as error:
-            st.error(str(error))
 st.divider()
 st.caption('CUN · Aprendizaje Automático · ACA 1   /   Datos de Chen, Online Retail II (UCI, CC BY 4.0) · Ejercicio académico con datos históricos.')
